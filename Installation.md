@@ -11,7 +11,7 @@ Currently installation instructions are only available for this particular revis
 
   It's a good idea to apply some insulation tape over the cut traces, to make sure that the wires we will be soldering later won't make contact with the traces.
 
-1. Now we are going to solder 7 wires, possibly of different colors to the controller port pins.
+1. Now we are going to solder 7 wires, possibly of different colors to the numbered pads above.
 
 1. Take 7 more wires of the same colors you used before and solder them to the I/O chip (IC4, 315-5237) according to the following table. Note that for a couple of wires you need to add a series resistor. The actual resistor value is not critical, anything in the 1k-10k range will probably do. I used 1k.
 
