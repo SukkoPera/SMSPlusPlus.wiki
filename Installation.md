@@ -25,7 +25,7 @@ Currently installation instructions are only available for this particular revis
     | 20        | 9              | TR (B2)    | Brown      | Yes             |
     | 21        | 7              | TH (Light) | Green      | Yes             |
 
-1. At last you should end up with something similar to the following. All wires should head to the right side of the board (which is the LEFT side for us, since we're working on the bottom of the board!). I suggest to put some blobs of hot glue here and there to hold things in place, like I did. I know I am no elegant modder. Feel free to do a better job than I did :smile:.
+1. At last you should end up with something similar to the following. All wires should head to the right side of the board (which is the LEFT side for us, since we're working on the back of the board!). I suggest to put some blobs of hot glue here and there to hold things in place, like I did. I know I am no elegant modder. Feel free to do a better job than I did :smile:.
 
   [[pics/io_chip.png]]
 
@@ -33,18 +33,20 @@ Currently installation instructions are only available for this particular revis
 
 1. Work on this side of the board is over, time for a test: connect wires of the same colors, power on your Master System and play a game. The controller should work normally. Now disconnect a wire at a time and check that the corresponding direction/button stops working for every wire you disconnect. If a button keeps working, recheck the traces you cut before.
 
-1. If you want to be able to reset your console, you will need to disconnect pin 33 of IC4 (315-5237) from the SMS board, lift it and solder a wire to it. I actually recommend to just cut it as near as possible to the board using some sharp flush cutters, or you can make use of some of the ideas at http://mercatopo-en.blogspot.it/2012/03/add-reset-button-to-your-master-system.html. Once you have lifted it, solder a wire to it. This will be your RESET OUT signal. I recommend to hold the wire in place with some hot glue, to avoid ripping your pin out if you pull the wire by accident.
+1. If you want to be able to reset your console, you will need to disconnect pin 33 of IC4 (315-5237) and lift it away from the SMS board. I actually recommend to just cut it as near as possible to the board using flush cutters, or you can make use of some of the ideas at http://mercatopo-en.blogspot.it/2012/03/add-reset-button-to-your-master-system.html. Once you have lifted it, solder a wire to it. This will be your RESET OUT signal. I recommend to hold the wire in place with some hot glue, to avoid ripping your pin out if you pull the wire by accident.
 
   [[pics/ic4_ic5.jpg]]
 
-1. If you want to be able to change the video mode, you will need to repeat the above with pin 57 of IC5 (315-5246). Solder another wire to it. Check the above image. This will be your VIDEO MODE OUT signal.
+1. If you want to be able to change the video mode, you will need to repeat the above with pin 57 of IC5 (315-5246) and solder another wire to it. Check the above image. This will be your VIDEO MODE OUT signal.
 
-1. If you want to be able to change the video mode from the console as well (and/or to turn the Pause button into a Reset button), you will need to lift the upper two pins of the Pause button from the SMS board and solder a wire to one of them. I would recommend cutting the left leg, which is nearer to the shield, and lifting the right one. Actually, I find it easier to **desolder the whole reset button**, lift the top legs and resolder the bottom legs. Whatever you do, make sure that the lifted legs do not touch the metal shield, **apply some heat shrinking tube** or insulation tape. This will be your PAUSE IN signal.
+1. If you want to be able to change the video mode from the console as well (and/or to turn the Pause button into a Reset button), you will need to lift the upper two pins of the Pause button from the SMS board and solder a wire to one of them. I would recommend cutting the left leg, which is closer to the shield, and lifting the right one. Actually, I find it easier to **desolder the whole Pause button**, lift the top legs and resolder the bottom legs. Whatever you do, make sure that the lifted legs do not touch the metal shield, **apply some heat shrinking tube** or insulation tape. This will be your PAUSE IN signal.
 
   [[pics/pause_in_out.jpg]]
 
-1. Solder a wire to the bottom leg of R9 as you can see in the image, or to one of the pads you just removed the Pause button legs from. This will be your PAUSE OUT signal.
+1. Solder a wire to the bottom leg of R9 as you can see in the above image, or to one of the pads you just removed the Pause button legs from. This will be your PAUSE OUT signal.
 
 1. All done, we can put the board back into the case. I suggest to cut part of the edge of the bottom metal shield and to straighten it, to allow some space for the wires. Note that the edge of the metal will be sharp, so apply some thick tape on all edges to avoid cutting wires of yourself!
 
  [[pics/bottom_shield.jpg]]
+
+1. Now connect all your wires to your chosen chip and enjoy!
