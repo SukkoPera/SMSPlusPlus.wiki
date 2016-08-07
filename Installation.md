@@ -13,7 +13,9 @@ Currently installation instructions are only available for a particular revision
 
 1. Now we are going to solder 7 wires, possibly of different colors to the controller port pins.
 
-1. Take 7 more wires of the same colors you used before and solder them to the I/O chip (IC4, 315-5237) pins as described.
+1. Take 7 more wires of the same colors you used before and solder them to the I/O chip (IC4, 315-5237) pins as described. Note that for two of the wires you need to add a resistor. The actual resistor value is not critical, anything in the 1k-10k range will probably do. I used 1k.
+
+  [[pics/io_chip.png]]
 
     | IC4 Pin # | Pad Port Pin # | Signal     | Wire Color |
     | --------- | -------------- | ---------- | ---------- |
@@ -22,8 +24,8 @@ Currently installation instructions are only available for a particular revision
     | 12        | 3              | Left       | Orange     |
     | 13        | 4              | Right      | Red        |
     | 14        | 6              | TL (B1)    | Yellow     |
-    | 20        | 7              | TH (Light) | Green      |
-    | 21        | 9              | TR (B2)    | Brown      |
+    | 20        | 9              | TR (B2)    | Brown      |
+    | 21        | 7              | TH (Light) | Green      |
 
 1. Time for a test: connect wires of the same colors, power on your Master System and play a game. The controller should work normally. Now disconnect a wire at a time and check that a direction/button stops working for every wire you disconnect. If a button keeps working, recheck the traces you cut before.
 
