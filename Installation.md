@@ -13,11 +13,21 @@ Currently installation instructions are only available for a particular revision
 
 1. Now we are going to solder 7 wires, possibly of different colors to the controller port pins.
 
-1. Take 7 more wires of the same colors you used before and solder them to the I/O chip pins as described.
+1. Take 7 more wires of the same colors you used before and solder them to the I/O chip (IC4, 315-5237) pins as described.
+
+    | IC4 Pin # | Pad Port Pin # | Signal     | Wire Color |
+    | --------- | -------------- | ---------- | ---------- |
+    | 10        | 1              | Up         | Blue       |
+    | 11        | 2              | Down       | Purple     |
+    | 12        | 3              | Left       | Orange     |
+    | 13        | 4              | Right      | Red        |
+    | 14        | 6              | TL (B1)    | Yellow     |
+    | 20        | 7              | TH (Light) | Green      |
+    | 21        | 9              | TR (B2)    | Brown      |
 
 1. Time for a test: connect wires of the same colors, power on your Master System and play a game. The controller should work normally. Now disconnect a wire at a time and check that a direction/button stops working for every wire you disconnect. If a button keeps working, recheck the traces you cut before.
 
-1. If you want to be able to reset your console, you will need to disconnect pin 33 of IC4 from the SMS board, lift it and solder a wire to it. I actually recommend to just cut it as near as possible to the board using some sharp flush cutters, or you can make use of some of the ideas at http://mercatopo-en.blogspot.it/2012/03/add-reset-button-to-your-master-system.html. Once you have lifted it, solder a wire to it. This will be your RESET OUT signal. I recommend to hold the wire in place with some hot glue, to avoid ripping your pin out if you pull the wire by accident.
+1. If you want to be able to reset your console, you will need to disconnect pin 33 of IC4 (315-5237) from the SMS board, lift it and solder a wire to it. I actually recommend to just cut it as near as possible to the board using some sharp flush cutters, or you can make use of some of the ideas at http://mercatopo-en.blogspot.it/2012/03/add-reset-button-to-your-master-system.html. Once you have lifted it, solder a wire to it. This will be your RESET OUT signal. I recommend to hold the wire in place with some hot glue, to avoid ripping your pin out if you pull the wire by accident.
 
   [[pics/ic4_ic5.jpg]]
 
