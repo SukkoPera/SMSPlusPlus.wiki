@@ -13,19 +13,25 @@ Currently installation instructions are only available for a particular revision
 
 1. Now we are going to solder 7 wires, possibly of different colors to the controller port pins.
 
-1. Take 7 more wires of the same colors you used before and solder them to the I/O chip (IC4, 315-5237) pins as described. Note that for two of the wires you need to add a resistor. The actual resistor value is not critical, anything in the 1k-10k range will probably do. I used 1k.
+1. Take 7 more wires of the same colors you used before and solder them to the I/O chip (IC4, 315-5237) pins as described. Note that for the wires going to ping 20 and 21 you need to add a resistor. The actual resistor value is not critical, anything in the 1k-10k range will probably do. I used 1k.
+
+    | IC4 Pin # | Pad Port Pin # | Signal     | Wire Color | Inline resistor |
+    | --------- | -------------- | ---------- | ---------- | --------------- |
+    | 10        | 1              | Up         | Blue       | No
+    | 11        | 2              | Down       | Purple     | No
+    | 12        | 3              | Left       | Orange     | No
+    | 13        | 4              | Right      | Red        | No
+    | 14        | 6              | TL (B1)    | Yellow     | No
+    | 20        | 9              | TR (B2)    | Brown      | Yes
+    | 21        | 7              | TH (Light) | Green      | Yes             |
+
+1. In the end you should come up with something similar to the following. I suggest to put some blobs of hot glue here and there like I did, to hold things in place.
 
   [[pics/io_chip.png]]
 
-    | IC4 Pin # | Pad Port Pin # | Signal     | Wire Color |
-    | --------- | -------------- | ---------- | ---------- |
-    | 10        | 1              | Up         | Blue       |
-    | 11        | 2              | Down       | Purple     |
-    | 12        | 3              | Left       | Orange     |
-    | 13        | 4              | Right      | Red        |
-    | 14        | 6              | TL (B1)    | Yellow     |
-    | 20        | 9              | TR (B2)    | Brown      |
-    | 21        | 7              | TH (Light) | Green      |
+  Note that there is no particular reason why the blue and purple wire are separate from the rest, they should all go together.
+
+  I know I am no elegant modder. Feel free to do a better job than I did :smile:.
 
 1. Time for a test: connect wires of the same colors, power on your Master System and play a game. The controller should work normally. Now disconnect a wire at a time and check that a direction/button stops working for every wire you disconnect. If a button keeps working, recheck the traces you cut before.
 
