@@ -25,17 +25,15 @@ Currently installation instructions are only available for this particular revis
     | 20        | 9              | TR (B2)    | Brown      | Yes             |
     | 21        | 7              | TH (Light) | Green      | Yes             |
 
-1. At last you should end up with something similar to the following. I suggest to put some blobs of hot glue here and there like I did, to hold things in place.
+1. At last you should end up with something similar to the following. All wires should head to the right side of the board (which is the LEFT side for us, since we're working on the bottom of the board!). I suggest to put some blobs of hot glue here and there to hold things in place, like I did. I know I am no elegant modder. Feel free to do a better job than I did :smile:.
 
   [[pics/io_chip.png]]
 
   Note that there is no particular reason why the blue and purple wire are separate from the rest, I only added them later because I'm lazy, but they should all go together.
 
-  PS: I know I am no elegant modder. Feel free to do a better job than I did :smile:.
+1. Work on this side of the board is over, time for a test: connect wires of the same colors, power on your Master System and play a game. The controller should work normally. Now disconnect a wire at a time and check that the corresponding direction/button stops working for every wire you disconnect. If a button keeps working, recheck the traces you cut before.
 
-1. The work on this side of the board is over, time for a test: connect wires of the same colors, power on your Master System and play a game. The controller should work normally. Now disconnect a wire at a time and check that the corresponding direction/button stops working for every wire you disconnect. If a button keeps working, recheck the traces you cut before.
-
-1. Now we are going to work on the other side of the board. If you want to be able to reset your console, you will need to disconnect pin 33 of IC4 (315-5237) from the SMS board, lift it and solder a wire to it. I actually recommend to just cut it as near as possible to the board using some sharp flush cutters, or you can make use of some of the ideas at http://mercatopo-en.blogspot.it/2012/03/add-reset-button-to-your-master-system.html. Once you have lifted it, solder a wire to it. This will be your RESET OUT signal. I recommend to hold the wire in place with some hot glue, to avoid ripping your pin out if you pull the wire by accident.
+1. If you want to be able to reset your console, you will need to disconnect pin 33 of IC4 (315-5237) from the SMS board, lift it and solder a wire to it. I actually recommend to just cut it as near as possible to the board using some sharp flush cutters, or you can make use of some of the ideas at http://mercatopo-en.blogspot.it/2012/03/add-reset-button-to-your-master-system.html. Once you have lifted it, solder a wire to it. This will be your RESET OUT signal. I recommend to hold the wire in place with some hot glue, to avoid ripping your pin out if you pull the wire by accident.
 
   [[pics/ic4_ic5.jpg]]
 
@@ -46,3 +44,7 @@ Currently installation instructions are only available for this particular revis
   [[pics/pause_in_out.jpg]]
 
 1. Solder a wire to the bottom leg of R9 as you can see in the image, or to one of the pads you just removed the Pause button legs from. This will be your PAUSE OUT signal.
+
+1. All done, we can put the board back into the case. I suggest to cut part of the edge of the bottom metal shield and to straighten it, to allow some space for the wires. Note that the edge of the metal will be sharp, so apply some thick tape on all edges to avoid cutting wires of yourself!
+
+ [[pics/bottom_shield.jpg]]
