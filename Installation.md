@@ -31,6 +31,8 @@ Currently installation instructions are only available for this particular revis
 
   Note that there is no particular reason why the blue and purple wire are separate from the rest, I only added them later because I'm lazy, but they should all go together.
 
+1. You will need two more wires to power your modchip, carrying +5V and GND. There are plenty of points on the board to take these from. I chose the two points that you can see in the upper left corner of the above image, feel free to do the same.
+
 1. Work on this side of the board is over, time for a test: connect wires of the same colors, power on your Master System and play a game. The controller should work normally. Now disconnect a wire at a time and check that the corresponding direction/button stops working for every wire you disconnect. If a button keeps working, recheck the traces you cut before.
 
 1. If you want to be able to reset your console, you will need to disconnect pin 33 of IC4 (315-5237) and lift it away from the SMS board. I actually recommend to just cut it as near as possible to the board using flush cutters, or you can make use of some of the ideas at http://mercatopo-en.blogspot.it/2012/03/add-reset-button-to-your-master-system.html. Once you have lifted it, solder a wire to it. This will be your RESET OUT signal. I recommend to hold the wire in place with some hot glue, to avoid ripping your pin out if you pull the wire by accident.
