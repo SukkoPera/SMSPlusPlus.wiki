@@ -1,4 +1,4 @@
-[[pics/warning.png]]
+[[pics/warning.png]]  
 **NOTE: Do the following at your own risk! I take no responsibility if you damage your console!**
 
 Currently installation instructions are only available for a particular revision of the Master System II.
@@ -15,10 +15,14 @@ Currently installation instructions are only available for a particular revision
 
 1. Time for a test: connect wires of the same colors, power on your Master System and play a game. The controller should work normally. Now disconnect a wire at a time and check that a direction/button stops working for every wire you disconnect. If a button keeps working, recheck the traces you cut before.
 
-1. If you want to be able to reset your console, you will need to disconnect pin 33 of IC4 from the SMS board, lift it and solder a wire to it. I actually recommend to just cut it as near as possible to the board using some sharp flush cutters, or you can make use of some of the ideas at http://mercatopo-en.blogspot.it/2012/03/add-reset-button-to-your-master-system.html. Once you have lifted it, solder a wire to it. This will be your RESET OUT signal.
+1. If you want to be able to reset your console, you will need to disconnect pin 33 of IC4 from the SMS board, lift it and solder a wire to it. I actually recommend to just cut it as near as possible to the board using some sharp flush cutters, or you can make use of some of the ideas at http://mercatopo-en.blogspot.it/2012/03/add-reset-button-to-your-master-system.html. Once you have lifted it, solder a wire to it. This will be your RESET OUT signal. I recommend to hold the wire in place with some hot glue, to avoid ripping your pin out if you pull the wire by accident.
 
-1. If you want to be able to change the video mode, you will need to repeat the above with pin 57 of IC5 (315-5246). Solder another wire to it. This will be your VIDEO MODE OUT signal.
+[[pics/ic4_ic5.jpg]]
+
+1. If you want to be able to change the video mode, you will need to repeat the above with pin 57 of IC5 (315-5246). Solder another wire to it. Check the above image. This will be your VIDEO MODE OUT signal.
 
 1. If you want to be able to change the video mode from the console as well (and/or to turn the Pause button into a Reset button), you will need to lift the upper two pins of the Pause button from the SMS board and solder a wire to one of them. I would recommend cutting the left leg, which is nearer to the shield, and lifting the right one. Actually, I find it easier to **desolder the whole reset button**, lift the top legs and resolder the bottom legs. Whatever you do, make sure that the lifted legs do not touch the metal shield, **apply some heat shrinking tube** or insulation tape. This will be your PAUSE IN signal.
 
-1. Solder a wire to the bottom leg of R9, or to one of the pads you just removed the Pause button legs from. This will be your PAUSE OUT signal.
+[[pics/pause_in_out.jpg]]
+
+1. Solder a wire to the bottom leg of R9 as you can see in the image, or to one of the pads you just removed the Pause button legs from. This will be your PAUSE OUT signal.
