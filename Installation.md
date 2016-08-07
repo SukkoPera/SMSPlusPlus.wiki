@@ -1,4 +1,6 @@
-Currently installation instructions are only available for a particular revisione of the Master System II.
+**NOTE: Do the following at your own risk! I take no responsibility if you damage your console!**
+
+Currently installation instructions are only available for a particular revision of the Master System II.
 
 1. Open up your console and remove the logic board.
 
