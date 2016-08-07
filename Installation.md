@@ -25,7 +25,7 @@ Currently installation instructions are only available for a particular revision
     | 20        | 9              | TR (B2)    | Brown      | Yes
     | 21        | 7              | TH (Light) | Green      | Yes             |
 
-1. In the end you should come up with something similar to the following. I suggest to put some blobs of hot glue here and there like I did, to hold things in place.
+1. At last you should end up with something similar to the following. I suggest to put some blobs of hot glue here and there like I did, to hold things in place.
 
   [[pics/io_chip.png]]
 
@@ -33,9 +33,9 @@ Currently installation instructions are only available for a particular revision
 
   I know I am no elegant modder. Feel free to do a better job than I did :smile:.
 
-1. Time for a test: connect wires of the same colors, power on your Master System and play a game. The controller should work normally. Now disconnect a wire at a time and check that a direction/button stops working for every wire you disconnect. If a button keeps working, recheck the traces you cut before.
+1. The work on this side of the board is over, time for a test: connect wires of the same colors, power on your Master System and play a game. The controller should work normally. Now disconnect a wire at a time and check that the corresponding direction/button stops working for every wire you disconnect. If a button keeps working, recheck the traces you cut before.
 
-1. If you want to be able to reset your console, you will need to disconnect pin 33 of IC4 (315-5237) from the SMS board, lift it and solder a wire to it. I actually recommend to just cut it as near as possible to the board using some sharp flush cutters, or you can make use of some of the ideas at http://mercatopo-en.blogspot.it/2012/03/add-reset-button-to-your-master-system.html. Once you have lifted it, solder a wire to it. This will be your RESET OUT signal. I recommend to hold the wire in place with some hot glue, to avoid ripping your pin out if you pull the wire by accident.
+1. Now we are going to work on the other side of the board. If you want to be able to reset your console, you will need to disconnect pin 33 of IC4 (315-5237) from the SMS board, lift it and solder a wire to it. I actually recommend to just cut it as near as possible to the board using some sharp flush cutters, or you can make use of some of the ideas at http://mercatopo-en.blogspot.it/2012/03/add-reset-button-to-your-master-system.html. Once you have lifted it, solder a wire to it. This will be your RESET OUT signal. I recommend to hold the wire in place with some hot glue, to avoid ripping your pin out if you pull the wire by accident.
 
   [[pics/ic4_ic5.jpg]]
 
