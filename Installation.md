@@ -3,7 +3,7 @@
 
 The following installation instructions are are based on the **IC BD M4Jr. PAL** revision of the Master System II logic board. Hopefully other Master System II boards are not too different, but the original Master System is definitely another story.
 
-1. Open up your console and remove the logic board.
+1. Take your console apart, remembering which screw goes where, and remove the logic board.
 
 1. We're going to work on the back side of the board first. We will need to sever all connections from the controller port to the I/O chip. Use a razor blade and/or a sharp cutter and take your time. Keep cutting until you get to the white layer. Be aware not to touch nearby tracks! Use a multimeter to check that you have really interrupted the electrical connection.
 
@@ -31,7 +31,7 @@ The following installation instructions are are based on the **IC BD M4Jr. PAL**
 
   Note that there is no particular reason why the blue and purple wire are separate from the rest, I only added them later because I'm lazy, but they should all go together.
 
-1. You will need two more wires to power your modchip, carrying +5V and GND. There are plenty of points on the board to take these from. I chose the two points that you can see in the upper left corner of the above image, feel free to do the same.
+1. You will need two more wires to power your modchip, carrying +5V and GND. There are plenty of points on the board to take these from. I chose the two points that you can see in the upper left corner of the above image (Red is +5V and Brown is GND), feel free to do the same.
 
 1. Work on this side of the board is over, time for a test: connect wires of the same colors, power on your Master System and play a game. The controller should work normally. Now disconnect a wire at a time and check that the corresponding direction/button stops working for every wire you disconnect. If a button keeps working, recheck the traces you cut before.
 
@@ -47,8 +47,8 @@ The following installation instructions are are based on the **IC BD M4Jr. PAL**
 
 1. Solder a wire to the bottom leg of R9 as you can see in the above image, or to one of the pads you just removed the Pause button legs from. This will be your PAUSE OUT signal.
 
-1. All done, we can put the board back into the case. I suggest to cut part of the edge of the bottom metal shield and to straighten it, to allow some space for the wires. Note that the edge of the metal will be sharp, so apply some thick tape on all edges to avoid cutting wires of yourself!
+1. All done, you can put the board back into the case. I suggest to cut part of the edge of the bottom metal shield and to straighten it, to allow some space for the wires. Note that the edge of the metal will be sharp, so apply some thick tape on all edges to avoid cutting wires of yourself!
 
  [[pics/bottom_shield.jpg]]
 
-1. Now connect all your wires to your chosen chip and enjoy!
+1. Finally connect all your wires to your chosen chip and enjoy!
