@@ -1,5 +1,5 @@
 [[pics/warning.png]]  
-**NOTE: Do the following at your own risk! I take no responsibility if you damage your console!**
+**NOTE: Do the following at your own risk! I take no responsibility if you damage your console, yourself or whatever!**
 
 Currently installation instructions are only available for this particular revision of the Master System II: IC BD M4Jr. PAL. Hopefully other Master System II board revisions are not too different, but the original Master System is definitely another story.
 
