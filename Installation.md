@@ -41,7 +41,7 @@ The following installation instructions are are based on the **IC BD M4Jr. PAL**
 
 1. If you want to be able to change the video mode, you will need to repeat the above with pin 57 of IC5 (315-5246) and solder another wire to it. Check the above image. This will be your VIDEO MODE OUT signal.
 
-1. If you want to be able to change the video mode from the console as well (and/or to turn the Pause button into a Reset button), you will need to lift the upper two pins of the Pause button from the SMS board and solder a wire to one of them. I would recommend cutting the left leg, which is closer to the shield, and lifting the right one. Actually, I find it easier to **desolder the whole Pause button**, lift the top legs and resolder the bottom legs. Whatever you do, make sure that the lifted legs do not touch the metal shield, **apply some heat shrinking tube** or insulation tape. This will be your PAUSE IN signal.
+1. If you want to be able to change the video mode from the console as well (and/or to turn the Pause button into a Reset button), you will need to lift the upper two pins of the Pause button from the SMS board and solder a wire to one of them. I would recommend cutting the left leg, which is closer to the shield, and lifting the right one. Actually, I find it easier to **desolder the whole Pause button**, lift the top legs and resolder the bottom legs. Whatever you do, make sure that the lifted legs do not touch the metal shield, **apply some heat shrinking tube** or insulation tape. This will be your PAUSE IN signal. Note that **if you are using an Arduino Nano, you will need to install a pull-up resistor (1k-10k should be fine) between PAUSE in and 5V**!
 
   [[pics/pause_in_out.jpg]]
 
