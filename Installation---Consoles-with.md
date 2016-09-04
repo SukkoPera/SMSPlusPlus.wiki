@@ -1,4 +1,4 @@
-If your console has a 315-5216 I/O Controller chip (IC4), use the following wiring:
+If your console has a [315-5216 I/O Controller chip (IC4)](http://www.smspower.org/Development/IOCtrlPinouts#315-5216), use the following wiring:
 
 
 | IC4 Pin # | Pad Port Pin # | Signal     | Wire Color | Inline resistor |
