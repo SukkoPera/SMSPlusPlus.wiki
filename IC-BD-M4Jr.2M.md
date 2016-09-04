@@ -1,8 +1,8 @@
-IC BD M4Jr.2M is a revision of the Master System 2 board featuring the [315-5216 I/O Controller chip (IC4)](http://www.smspower.org/Development/IOCtrlPinouts#315-5216) (which is hidden under the Arduino Nano used for this mod).
+IC BD M4Jr.2M is a revision of the Master System 2 board featuring the [315-5216 I/O Controller chip (IC4)](http://www.smspower.org/Development/IOCtrlPinouts#315-5216) (hidden under the Arduino Nano in this picture).
 
 [[pics/ic_bd_m4jr_2m.png]]
 
-Use the following wiring with this board:
+With this board you can use the same wiring instructions as [[IC BD M4Jr. PAL]], but when it comes to soldering wires to the I/O chip, follow this table:
 
 | IC4 Pin # | Pad Port Pin # | Signal     | Wire Color | Inline resistor |
 | --------- | -------------- | ---------- | ---------- | --------------- |
