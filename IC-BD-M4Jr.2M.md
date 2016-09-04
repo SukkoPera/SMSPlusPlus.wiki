@@ -1,4 +1,4 @@
-IC BD M4Jr.2M is a revision of the Master System 2 board featuring the [315-5216 I/O Controller chip (IC4)](http://www.smspower.org/Development/IOCtrlPinouts#315-5216)
+IC BD M4Jr.2M is a revision of the Master System 2 board featuring the [315-5216 I/O Controller chip (IC4)](http://www.smspower.org/Development/IOCtrlPinouts#315-5216) (which is hidden under the Arduino Nano used for this mod).
 
 [[pics/ic_bd_m4jr_2m.png]]
 
@@ -17,3 +17,5 @@ Use the following wiring with this board:
 Also, the RESET OUT signal is on pin 22.
 
 [[pics/io_chip_5216.png]]
+
+_(All pictures contributed by ASSEMblerGames Forum member MoockyLoock - Thanks!)_
