@@ -18,8 +18,8 @@
    inkscape:version="0.91 r13725"
    sodipodi:docname="io_chip_5216.svg"
    inkscape:export-filename="/home/sukko/Development/SMSPlusPlus.wiki/pics/io_chip_5216.png"
-   inkscape:export-xdpi="31.58"
-   inkscape:export-ydpi="31.58">
+   inkscape:export-xdpi="31.578947"
+   inkscape:export-ydpi="31.578947">
   <defs
      id="defs4">
     <marker
@@ -45,9 +45,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="0.35355339"
-     inkscape:cx="-515.49597"
-     inkscape:cy="-55.33236"
+     inkscape:zoom="0.25"
+     inkscape:cx="478.52927"
+     inkscape:cy="-52.404308"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -136,15 +136,18 @@
          y="812.83569">Pin 22 - RESET OUT</tspan></text>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:85.40925598px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#aa7815;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       style="font-style:normal;font-weight:normal;font-size:85.40925598px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#00ff00;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="814.22662"
        y="698.02258"
        id="text8821"
-       sodipodi:linespacing="125%"><tspan
+       sodipodi:linespacing="125%"
+       inkscape:export-xdpi="31"
+       inkscape:export-ydpi="31"
+       inkscape:export-filename="/home/sukko/Development/SMSPlusPlus.wiki/pics/io_chip_5216.png"><tspan
          sodipodi:role="line"
          id="tspan8823"
          x="814.22662"
-         y="698.02258">9</tspan></text>
+         y="698.02258">7</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:85.40925598px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#ff0000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
@@ -202,7 +205,7 @@
          y="698.02258">6</tspan></text>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:85.40925598px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#00ff00;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       style="font-style:normal;font-weight:normal;font-size:85.40925598px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#ab7919;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="885.82532"
        y="699.23199"
        id="text8821-9"
@@ -210,7 +213,7 @@
          sodipodi:role="line"
          id="tspan8823-7"
          x="885.82532"
-         y="699.23199">7</tspan><tspan
+         y="699.23199">9</tspan><tspan
          sodipodi:role="line"
          x="885.82532"
          y="805.99359"
@@ -228,7 +231,7 @@
          y="537.34198">Pin 25</tspan></text>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:128.56668091px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#aa7815;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       style="font-style:normal;font-weight:normal;font-size:128.56668091px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#00ff00;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;"
        x="220.18549"
        y="514.29199"
        id="text8910-0"
@@ -238,7 +241,7 @@
          x="220.18549"
          y="514.29199">Pin 31</tspan></text>
     <path
-       style="fill:#aa7815;fill-opacity:1;fill-rule:evenodd;stroke:#aa7815;stroke-width:15;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:#00ff00;fill-opacity:1;fill-rule:evenodd;stroke:#00ff00;stroke-width:15;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        d="m 556.41789,536.80758 243.4468,79.802"
        id="path9685"
        inkscape:connector-curvature="0" />
@@ -323,14 +326,14 @@
            x="1025.7142"
            y="272.36221" /></flowRegion><flowPara
          id="flowPara5193" /></flowRoot>    <ellipse
-       style="fill:none;fill-opacity:1;stroke:#aa7815;stroke-width:7.28903294;stroke-linecap:butt;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       style="fill:none;fill-opacity:1;stroke:#00ff00;stroke-width:7.28903294;stroke-linecap:butt;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="path9454-1-54-8"
        cx="846.57141"
        cy="754.07648"
        rx="30.924747"
        ry="31.661051" />
     <ellipse
-       style="fill:none;fill-opacity:1;stroke:#00ff00;stroke-width:7.28903294;stroke-linecap:butt;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       style="fill:none;fill-opacity:1;stroke:#ab7919;stroke-width:7.28903294;stroke-linecap:butt;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="path9454-1-54-6"
        cx="920.85712"
        cy="754.07648"
