@@ -1,5 +1,8 @@
-If your console has a [315-5216 I/O Controller chip (IC4)](http://www.smspower.org/Development/IOCtrlPinouts#315-5216), use the following wiring:
+IC BD M4Jr.2M is a revision of the Master System 2 board featuring the [315-5216 I/O Controller chip (IC4)](http://www.smspower.org/Development/IOCtrlPinouts#315-5216)
 
+[[pics/ic_bd_m4jr_2m.png]]
+
+Use the following wiring with this board:
 
 | IC4 Pin # | Pad Port Pin # | Signal     | Wire Color | Inline resistor |
 | --------- | -------------- | ---------- | ---------- | --------------- |
