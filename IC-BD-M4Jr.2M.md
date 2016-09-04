@@ -2,7 +2,7 @@ IC BD M4Jr.2M is a revision of the Master System 2 board featuring the [315-5216
 
 [[pics/ic_bd_m4jr_2m.png]]
 
-With this board you can use the same wiring instructions as [[IC BD M4Jr. PAL]], but when it comes to soldering wires to the I/O chip, follow this table:
+With this board you can use the same wiring instructions as [[IC BD M4Jr. PAL|Installation]], but when it comes to soldering wires to the I/O chip, follow this table:
 
 | IC4 Pin # | Pad Port Pin # | Signal     | Wire Color | Inline resistor |
 | --------- | -------------- | ---------- | ---------- | --------------- |
