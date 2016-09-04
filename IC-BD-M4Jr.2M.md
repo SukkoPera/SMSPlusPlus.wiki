@@ -11,8 +11,8 @@ IC BD M4Jr.2M is a revision of the Master System 2 board featuring the [315-5216
   | 27        | 3              | Left       | Orange     | No              |
   | 28        | 4              | Right      | Red        | No              |
   | 29        | 6              | TL (B1)    | Yellow     | No              |
-  | 30        | 9              | TR (B2)    | Green      | Yes             |
-  | 31        | 7              | TH (Light) | Brown      | Yes             |
+  | 30        | 9              | TR (B2)    | Brown      | Yes             |
+  | 31        | 7              | TH (Light) | Green      | Yes             |
 
   [[pics/io_chip_5216.png]]
 
