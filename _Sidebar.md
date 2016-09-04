@@ -3,5 +3,5 @@
   * [[Chip Preparation]]
 * [[Installation]]
   * [[IC BD M4Jr. PAL|Installation]]
-  * [[IC BD M4Jr.M2]]
+  * [[IC BD M4Jr.2M]]
 * [[FAQ]]
