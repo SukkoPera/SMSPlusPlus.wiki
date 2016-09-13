@@ -23,7 +23,7 @@ If you are experiencing unexpected behaviour with SMS++, here are some instructi
 //~ #define DEBUG_PAD
   ```
 
-  UNcomment it (i.e., remove the leading //~, tilde included), recompile and reupload. Now press some buttons on your pad, and they should be reported in the serial monitor. Please try them one at a time first, then in combos, and check if they are reported correctly. If so, check that UP+DOWN and LEFT+RIGHT are NEVER reported at the same time.
+  UNcomment it (i.e., remove the leading //~, tilde included), recompile and reupload. Now press some buttons on your pad and you should see them reported in the serial monitor: please try them one at a time first, then in combos, and check if they are reported correctly. If so, check that UP+DOWN and LEFT+RIGHT are NEVER reported at the same time.
 
 If anything weird occurs, check your wiring and that the traces you cut are actually interrupted. When you have fixed the issue, follow the instructions in the reverse order and rollback any changes you made to the sketch, finally recompile and reupload it.
 
