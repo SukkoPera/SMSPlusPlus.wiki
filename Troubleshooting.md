@@ -1,6 +1,6 @@
 If you are experiencing unexpected behaviour with SMS++, here are some instructions to help troubleshooting the issue:
 
-* If you power your Arduino stright from the SMS, remove the +5V wire, but leave GND connected. If you want to avoid this step, you can put a Schottky diode on the +5V line, so that the SMS will power the Arduino, but not the other way round. Note that __a _Schottky_ diode (or any diode dropping < 0.5V) is required, if you use a regular diode (which drops 0.6-0.7V) you can damage your Arduino__!
+* If you power your Arduino stright from the SMS, remove the +5V wire, but leave GND connected. If you want to avoid this step, you can put a Schottky diode on the +5V line, so that the SMS will power the Arduino but not the other way round. Note that __a _Schottky_ diode (or any diode dropping < 0.5V) is required, if you use a regular diode (which drops 0.6-0.7V) you can damage your Arduino__!
 
 * Plug a known-working pad into the SMS.
 
