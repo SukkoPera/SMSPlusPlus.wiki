@@ -8,8 +8,10 @@ If you are experiencing weird behaviour with SMS++, here are some instructions t
 
 * Open the Arduino IDE and load the SMS++ sketch. Look around line 96 (if you are using an Uno) or 195 (Nano) and find the lines that read:
 
-  #define MODE_LED_R_PIN 0
-  #define MODE_LED_G_PIN 1
+```
+#define MODE_LED_R_PIN 0
+#define MODE_LED_G_PIN 1
+```
 
 Comment them out (i.e.: place two slashes (_//_) in front of them). Recompile and reupload (The Nano will reset, screen flicker and or SMS reset, don't worry again). This will enable debug mode. If you have wired leds, they will light weirdly when debug mode is activated, so ignore them.
 
@@ -17,7 +19,9 @@ Comment them out (i.e.: place two slashes (_//_) in front of them). Recompile an
 
 * If type corresponds, UNcomment line 349:
 
-  //~ #define DEBUG_PAD
+```
+//~ #define DEBUG_PAD
+```
 
 (i.e., remove the leading //~, tilde included), recompile and reupload. Now you should be able to see the keys you press in the serial monitor, please try them one at a time and check if they are reported correctly. If so, check that UP+DOWN and LEFT+RIGHT are NEVER reported at the same time.
 
