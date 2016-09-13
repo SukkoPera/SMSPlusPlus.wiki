@@ -13,7 +13,7 @@ If you are experiencing unexpected behaviour with SMS++, here are some instructi
 #define MODE_LED_G_PIN 1
   ```
   
-  Comment them out (i.e.: place two slashes (_//_) in front of them). Recompile and reupload (The Nano will reset, screen flicker and or SMS reset, don't worry again). This will enable debug mode. If you have wired leds, they will light weirdly when debug mode is activated, so ignore them.
+  Comment them out (i.e.: place two slashes - _//_ - in front of them). Recompile and reupload (The Nano will reset, screen flicker and or SMS reset, don't worry again). This will enable debug mode. If you have wired leds, they will act weirdly when debug mode is activated, just ignore them.
 
 * Open the Arduino built-in serial terminal, set speed to 115200 bps and you should be able to read some text, saying at least the detected pad type. If that does not correspond to the actual pad you are using, well, that's pretty weird.
 
@@ -23,7 +23,7 @@ If you are experiencing unexpected behaviour with SMS++, here are some instructi
 //~ #define DEBUG_PAD
   ```
 
-  UNcomment it (i.e., remove the leading //~, tilde included), recompile and reupload. Now you should be able to see the keys you press in the serial monitor, please try them one at a time and check if they are reported correctly. If so, check that UP+DOWN and LEFT+RIGHT are NEVER reported at the same time.
+  UNcomment it (i.e., remove the leading //~, tilde included), recompile and reupload. Now press some buttons on your pad, and they should be reported in the serial monitor. Please try them one at a time first, then in combos, and check if they are reported correctly. If so, check that UP+DOWN and LEFT+RIGHT are NEVER reported at the same time.
 
 If anything weird occurs, check your wiring and that the traces you cut are actually interrupted. When you have fixed the issue, follow the instructions in the reverse order and rollback any changes you made to the sketch, finally recompile and reupload it.
 
