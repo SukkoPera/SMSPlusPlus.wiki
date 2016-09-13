@@ -4,4 +4,5 @@
 * [[Installation]]
   * [[IC BD M4Jr. PAL|Installation]]
   * [[IC BD M4Jr.2M]]
+* [[Troubleshooting]]
 * [[FAQ]]
