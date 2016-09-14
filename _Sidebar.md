@@ -1,4 +1,5 @@
 * [[Welcome!|Home]]
+* [[Compatibility List]]
 * [[Choosing a Microcontroller]]
   * [[Chip Preparation]]
 * [[Installation]]
