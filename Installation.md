@@ -25,7 +25,7 @@ The following installation instructions are are based on the **IC BD M4Jr. PAL**
     | 20        | 9              | TR (B2)    | Brown      | Yes             |
     | 21        | 7              | TH (Light) | Green      | Yes             |
 
-1. At last you should end up with something similar to the following. All wires should head to the right side of the board (which is the LEFT side for us, since we're working on the back of the board!). I suggest to put some blobs of hot glue here and there to hold things in place, like I did. I know I am no elegant modder. Feel free to do a better job than I did and submit pictures :smile:.
+1. In the end you should end up with something similar to the following. All wires should head to the right side of the board (which is the LEFT side for us, since we're working on the back of the board!). I suggest to put some blobs of hot glue here and there to hold things in place, like I did. I know I am no elegant modder. Feel free to do a better job than I did and submit pictures :smile:.
 
   [[pics/io_chip.png]]
 
