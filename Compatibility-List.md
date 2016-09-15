@@ -11,4 +11,10 @@
 
 # Games
 
-No issues with any game are currently known.
+No issues with any game are currently known. Even the games that normally do not work on the SMS when using a Mega Drive/Genesis controller should work with SMS++, namely:
+- Bomber Raid
+- Montezuma's Revenge
+- Penguin Land
+- Shanghai
+- Where in the World is Carmen Sandiego?
+- Wonder Boy in Monster Land
