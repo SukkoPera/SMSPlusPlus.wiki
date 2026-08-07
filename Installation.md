@@ -1,5 +1,7 @@
 <p align="center">[[pics/warning.png]]</p>
-**NOTE: Do the following at your own risk! I take no responsibility if you damage your console, yourself or whatever!**
+
+> [!WARNING]
+> Do the following at your own risk! I take no responsibility if you damage your console, yourself or whatever!
 
 The following installation instructions are are based on the **IC BD M4Jr. PAL** revision of the Master System II logic board. Hopefully other Master System II boards are not too different, but the original Master System is definitely another story.
 
